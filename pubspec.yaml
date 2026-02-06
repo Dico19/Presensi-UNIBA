@@ -1,0 +1,84 @@
+name: presensi_uniba
+description: "Aplikasi absensi kampus online scan QR"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.2.0
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.3.0
+
+  # QR / Scanner
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.2.3
+
+  # Utils
+  intl: ^0.19.0
+
+  # ✅ PDF Export
+  pdf: ^3.11.0
+  printing: ^5.13.4
+
+  # Upload / Compress (untuk IZIN upload bukti)
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.2.0
+
+  # Notifications
+  shared_preferences: ^2.2.3
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+  # flutter_timezone: ^1.0.8 # opsional
+
+  # ✅ Beep / Sound (Scan sukses)
+  audioplayers: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # App Icon Generator
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Logos
+    - assets/uniba_logo.png
+    - assets/uniba_logo_app.png
+    - assets/uniba_logok.png
+
+    # Team
+    - assets/team/hani.jpeg
+    - assets/team/putri.jpeg
+    - assets/team/indra.jpeg
+    - assets/team/kubil.png
+    - assets/team/kubill.png
+    - assets/team/nabil.png
+    - assets/team/ridok.png
+    - assets/team/kartikaa.png
+    - assets/team/indraa.png
+    - assets/team/dico.png
+    - assets/sfx/beep.mp3
+
+# ✅ APP ICON CONFIG (Android + iOS)
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  # Ikon utama (dipakai iOS & fallback Android)
+  image_path: assets/uniba_logok.png
+
+  # Android adaptive icon (Android 8+)
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: assets/uniba_logo_app.png

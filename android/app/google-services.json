@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "97591361693",
+    "project_id": "presensi-uniba",
+    "storage_bucket": "presensi-uniba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97591361693:android:741697f36669763137d474",
+        "android_client_info": {
+          "package_name": "com.example.presensi_uniba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_R_G3nM5JSOobnSxnMgGEYK3m1BXJC5I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
