@@ -1,6 +1,6 @@
 # 📱 Aplikasi Presensi UNIBA
 
-Aplikasi Presensi UNIBA adalah aplikasi presensi berbasis **Flutter & Firebase** yang dirancang untuk mendukung proses presensi perkuliahan secara **digital, aman, dan terstruktur** di lingkungan Universitas UNIBA.
+Aplikasi Presensi UNIBA adalah aplikasi presensi berbasis **Flutter & Firebase** yang dirancang untuk mendukung proses presensi perkuliahan secara **digital, aman, dan terstruktur** di lingkungan Universitas Universitas Bina Bangsa.
 
 Aplikasi ini mendukung **tiga role utama**:
 - 👨‍💼 **Admin**
